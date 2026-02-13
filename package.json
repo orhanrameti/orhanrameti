@@ -1,0 +1,12 @@
+{
+  "name": "orhan-portfolio",
+  "version": "1.0.0",
+  "description": "Orhan Rameti Portfolio Website",
+  "scripts": {
+    "start": "live-server --port=5500 --open=/index.html",
+    "dev": "live-server --port=5500 --open=/index.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
